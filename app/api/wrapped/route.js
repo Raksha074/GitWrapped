@@ -388,7 +388,7 @@ export async function GET(request) {
                             {`GitHub Wrapped ${data.year}`}
                         </div>
                         <div style={s.footerRightSubtitle}>
-                            Made with gitwrapp. Build by- Hexagon Digital Services
+                            Made with gitwrapp. Build by- Raksha Narware
                         </div>
                     </div>
                 </div>
