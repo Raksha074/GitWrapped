@@ -1,0 +1,59 @@
+{
+  "sorted_middleware": [
+    "/api/wrapped/route"
+  ],
+  "middleware": {},
+  "instrumentation": null,
+  "functions": {
+    "/api/wrapped/route": {
+      "files": [
+        "server/middleware-build-manifest.js",
+        "server/interception-route-rewrite-manifest.js",
+        "server/server-reference-manifest.js",
+        "server/app/api/wrapped/route_client-reference-manifest.js",
+        "server/edge/chunks/_next-internal_server_app_api_wrapped_route_actions_1lu93z02-1tea.js",
+        "server/edge/chunks/node_modules_next_dist_esm_shared_lib_1evxw7ad804zr._.js",
+        "server/edge/chunks/node_modules_next_dist_esm_server_02ggt4ynkgu04._.js",
+        "server/edge/chunks/node_modules_next_dist_esm_1rikf34fc_4lf._.js",
+        "server/edge/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_08xzt0yszek80._.js",
+        "server/edge/chunks/node_modules_next_dist_compiled_@vercel_og_1yocwnlfu8akq._.js",
+        "server/edge/chunks/node_modules_next_dist_compiled_08p5vro-x2u-a._.js",
+        "server/edge/chunks/node_modules_next_dist_17lgfze6brfoa._.js",
+        "server/edge/chunks/[root-of-the-server]__1bmkuv6wf1t9r._.js",
+        "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_04y6ki1jvrzpw.js"
+      ],
+      "name": "app/api/wrapped/route",
+      "page": "/api/wrapped/route",
+      "entrypoint": "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_04y6ki1jvrzpw.js",
+      "matchers": [
+        {
+          "regexp": "^/api/wrapped(?:/)?$",
+          "originalSource": "/api/wrapped"
+        }
+      ],
+      "wasm": [
+        {
+          "name": "wasm_10a187050363648b49a36c79d5266d2c",
+          "filePath": "server/edge/chunks/node_modules_next_dist_compiled_@vercel_og_yoga_0athij3ijk6je.wasm"
+        },
+        {
+          "name": "wasm_f44326dff3d0cd7f857642d1f1155024",
+          "filePath": "server/edge/chunks/node_modules_next_dist_compiled_@vercel_og_resvg_0athij3ijk6je.wasm"
+        }
+      ],
+      "assets": [
+        {
+          "name": "server/edge/assets/Geist-Regular.05-7db9wczy07.ttf",
+          "filePath": "server/edge/assets/Geist-Regular.05-7db9wczy07.ttf"
+        }
+      ],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "JrpOkR+qdb1iotsF/x/ET8wXD4Lswkc77sLMtDW4LPg=",
+        "__NEXT_PREVIEW_MODE_ID": "64f094e4c960ab80fc31e7845b56e5bf",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "960db812a895dd2249c040de43b2052320baf3eb33583fe3d657e0725b773851",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "10ea974b2a189e58a6f5ec4d3b5dba29d3f312a8a3733e653f1d66858f148e6e"
+      }
+    }
+  }
+}
